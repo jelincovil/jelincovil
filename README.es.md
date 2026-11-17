@@ -4,7 +4,36 @@
 
 [English (en)](README.md) · Español (es)
 
-Estadístico y data scientist aplicado. Mi trabajo se concentra en la inferencia causal: estimar efectos, explicitar los supuestos y dejar cada resultado reproducible, en lugar de limitarse a predecir. Dirijo el Centro de Inferencia Causal de la Universidad Nacional de Ingeniería (UNI, Perú), dicto docencia de posgrado y asesoro a organizaciones en evaluación de impacto y modelamiento estadístico.
+[![Web](https://img.shields.io/badge/web-jelincovil.github.io-2563eb?style=flat&logo=googlechrome&logoColor=white)](https://jelincovil.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jaime--lincovil--curivil-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaime-enrique-lincovil-curivil-973a9b186/)
+[![Email](https://img.shields.io/badge/email-outliersj%40gmail.com-6b7280?style=flat&logo=gmail&logoColor=white)](mailto:outliersj@gmail.com)
+[![arXiv](https://img.shields.io/badge/arXiv-2609.26776-b31b1b?style=flat)](https://doi.org/10.48550/arXiv.2609.26776)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.18354-b31b1b?style=flat)](https://doi.org/10.48550/arXiv.2608.18354)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4633--4033-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4633-4033)
+
+**Inferencia causal que se puede verificar** — cotas con demostración, resultados reproducibles, código ejecutable. Dirijo el Centro de Inferencia Causal de la Universidad Nacional de Ingeniería (UNI, Perú), dicto docencia de posgrado en inferencia causal y estadística, y asesoro a organizaciones en evaluación de impacto y modelamiento estadístico. Doctor en Estadística (USP, Brasil); 6+ años entregando en Python, R y SQL — desde pipelines efímeros y preservadores de privacidad para datos de salud hasta argumentos formalmente verificados (Lean 4).
+
+**Si mis materiales le sirven para su tesis, su curso o su análisis: dé un star al repo, cítelo o compártalo. Así se difunde este perfil.**
+
+## Empiece aquí
+
+### 🎓 Estudiante de posgrado
+- **[DES504 · Inferencia Causal Aplicada con Python](https://github.com/jlincovilc-pe/des504-inferencia-causal)** — curso de maestría UNI: proofs-to-Python, |ATE| ≤ W₁ ≤ W^{G,1}, cada cota verificada con `assert`, semilla 42.
+- **[Time Series Forecasting y MLOps](https://github.com/jlincovilc-pe/repositorio-forecasting-data-science)** — curso completo y reproducible: 8 datasets reales, notebooks ejecutados, monografía de 122 páginas.
+- **[Plantillas de tesis UNI/APA en Typst](https://github.com/jelincovil/grupo_estudio_inferencia_causal_uni_peru)** — plantillas compilables para tesis de ingeniería y posgrado, en español.
+
+### 🔬 Investigación
+- **[Principios de Birnbaum en diagramas de Venn — versión extendida con verificación en Lean](https://doi.org/10.48550/arXiv.2609.26776)** (arXiv:2609.26776)
+- **[¿Experiencia mayoral o capacidad municipal?](https://doi.org/10.48550/arXiv.2608.18354)** Evidencia de resultados negativos sobre ejecución presupuestal municipal en Perú (arXiv:2608.18354)
+- **[tws-palomar](https://github.com/jelincovil/tws-palomar)** — superficie de comparador en Lean 4 para el certificado del kernel TWS db2 (compañero de `tws-repro`)
+- **[La calibración común no es un estimando común](https://github.com/jelincovil/common-calibration-ohie)** — paquete de reproducción OHIE (tests de permutación)
+- **[Assessing value-at-risk and expected shortfall predictions](https://periodicos.fgv.br/rbfin/article/view/78758)** — *Brazilian Review of Finance* 17(4), 2019
+
+### 🏢 Organización o equipo
+- **Evaluación de impacto y modelamiento estadístico** — estudios causales con encuestas nacionales (calidad de vida y salud, [caso Instituto Teodoro Wickel](https://github.com/jelincovil/evolucion_encuesta_calidad_vida_salud_nacional_chile/blob/main/estudios_teodoro_wickel_tco/README.md)).
+- **Sistemas de datos con privacidad** — pipelines efímeros donde el dato crudo nunca toca disco; solo sobreviven los parámetros aprendidos (Observatorio Comunitario de Datos, UDLA; ganador del fondo interno de innovación).
+- **Forecasting y riesgo** — backtesting de VaR / Expected Shortfall en R/Python ([Backtesting-VaR-ES](https://github.com/jelincovil/Backtesting-VaR-ES)).
+- Contacto: **outliersj@gmail.com** · [LinkedIn](https://www.linkedin.com/in/jaime-enrique-lincovil-curivil-973a9b186/)
 
 ## Cursos y material docente
 
@@ -34,6 +63,18 @@ Maestría en Ciencias e Ingeniería Estadística, UNI. Marco unificador: la **Ge
 ### Material complementario
 
 - **[Distribuciones de probabilidad con R (Shiny)](https://github.com/jelincovil/graficos_distribuciones_probabilidad)** — aplicación interactiva para docencia.
+- **[datasets_for_teaching](https://github.com/jelincovil/datasets_for_teaching)** — los ocho datasets reales usados en mis cursos.
+
+## Código abierto — trabajo destacado
+
+| Repo | Qué es | Por qué puede importarle |
+|---|---|---|
+| [des504-inferencia-causal](https://github.com/jlincovilc-pe/des504-inferencia-causal) | Curso de maestría UNI, 32 capítulos + notebooks + libro PDF | Inferencia causal enseñada proof-first, en español y reproducible |
+| [repositorio-forecasting-data-science](https://github.com/jlincovilc-pe/repositorio-forecasting-data-science) | Curso Forecasting & MLOps + monografía de 122 págs | Benchmarks honestos: cuándo gana el baseline ingenuo |
+| [grupo_estudio_inferencia_causal_uni_peru](https://github.com/jelincovil/grupo_estudio_inferencia_causal_uni_peru) | Plantillas de tesis UNI/APA en Typst + LaTeX | Plantillas compilables para tesis de ingeniería y posgrado |
+| [tws-palomar](https://github.com/jelincovil/tws-palomar) | Comparador en Lean 4 para el certificado del kernel TWS db2 | Verificación formal aplicada a kernels estadísticos |
+| [prototipo_ml_causal](https://github.com/jelincovil/prototipo_ml_causal) | AIPW, DoWhy, monitor causal + FastAPI con abstención | Cómo se ve el causal ML en producción |
+| [Statistical_programming_with_R](https://github.com/jelincovil/Statistical_programming_with_R) | Curso de programación en R para estadística | Material docente probado en aula |
 
 ## Consultoría y proyectos aplicados
 
@@ -45,8 +86,15 @@ Maestría en Ciencias e Ingeniería Estadística, UNI. Marco unificador: la **Ge
 
 **Director del Centro de Inferencia Causal**, Universidad Nacional de Ingeniería (UNI), Perú. Líneas de trabajo: inferencia causal aplicada, evaluación de impacto, sistemas de inteligencia causal y formación de posgrado en estadística.
 
+## Difunda este perfil
+
+Si este perfil o mis materiales le resultaron útiles: ⭐ dé star a los repositorios que use, cite los preprints y cursos, y compártalos con su grupo de estudio. Para charlas, colaboraciones docentes o consultoría, escriba a **outliersj@gmail.com**.
+
 ## Contacto
 
-- LinkedIn: [jaime-lincovil-curivil](https://www.linkedin.com/in/jaime-lincovil-curivil)
+- Email: [outliersj@gmail.com](mailto:outliersj@gmail.com)
+- LinkedIn: [jaime-enrique-lincovil-curivil-973a9b186](https://www.linkedin.com/in/jaime-enrique-lincovil-curivil-973a9b186/)
+- ORCID: [0000-0003-4633-4033](https://orcid.org/0000-0003-4633-4033)
 - GitHub: [@jelincovil](https://github.com/jelincovil)
-- Ubicación: Chile
+- Web: [jelincovil.github.io](https://jelincovil.github.io)
+- Ubicación: Temuco, Chile
