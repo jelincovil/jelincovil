@@ -2,7 +2,7 @@
 
 **PhD in Statistics · Causal Inference · Teaching and applied consulting**
 
-English (en) · [Español (es)](README.es.md)
+English (en) · [Português (pt)](README.pt.md) · [简体中文 (zh)](README.zh.md) · [Español (es)](README.es.md)
 
 [![Web](https://img.shields.io/badge/web-jelincovil.github.io-2563eb?style=flat&logo=googlechrome&logoColor=white)](https://jelincovil.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jaime--lincovil--curivil-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaime-enrique-lincovil-curivil-973a9b186/)
